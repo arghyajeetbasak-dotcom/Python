@@ -1,11 +1,11 @@
-num1=int(input("Enter first number: "))
-num2=int(input("Enter second number: "))
-while(num1>0 and num2>0):
-    if(num1>num2):
-        num1=num1%num2
+a=int(input("Enter first number: "))
+b=int(input("Enter second number: "))
+while(a>0 and b>0):
+    if a>b:
+        a=a%b
     else:
-        num2=num2%num1
-if(num1==0):
-    print(f"GCD = {num2}")
+        b=b%a
+if b==0:
+    print(a)
 else:
-    print(f"GCD = {num1}")
+    print(b)
